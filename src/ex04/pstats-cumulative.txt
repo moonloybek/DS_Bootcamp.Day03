@@ -1,0 +1,15 @@
+Sun Sep 14 18:07:10 2025    profiling-sleep.prof
+
+         918252 function calls (890478 primitive calls) in 11.251 seconds
+
+   Ordered by: cumulative time
+   List reduced from 2024 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    168/1    0.001    0.000   11.251   11.251 {built-in method builtins.exec}
+        1    0.001    0.001   11.251   11.251 financial.py:1(<module>)
+        1    0.000    0.000   10.856   10.856 financial.py:7(fetch_financials)
+        1    0.000    0.000    5.375    5.375 api.py:62(get)
+        1    0.000    0.000    5.375    5.375 api.py:14(request)
+
+
